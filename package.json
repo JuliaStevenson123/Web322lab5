@@ -1,0 +1,26 @@
+{
+  "name": "myserver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "tw:build": "npx @tailwindcss/cli -i ./public/css/tailwind.css -o ./public/css/main.css"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "@tailwindcss/typography": "^0.5.20",
+    "daisyui": "^5.5.23",
+    "tailwindcss": "^4.3.0"
+  },
+  "MY NOTES": {
+    "Notes 1": "Remove watch it slows down compile and use all code from both examples experiment on the weekend"
+  }
+}
+
